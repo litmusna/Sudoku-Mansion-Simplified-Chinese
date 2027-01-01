@@ -2,9 +2,9 @@
 
 [简体中文](README.md) · **English**
 
-**[Download the patch (V1.7.4, ZIP)](https://github.com/litmusna/Sudoku-Mansion-Simplified-Chinese/releases/download/V1.7.4/SudokuMansion-CN-V1.7.4.zip)**
+**[Download the patch (V1.7.4.1, ZIP)](https://github.com/litmusna/Sudoku-Mansion-Simplified-Chinese/releases/download/V1.7.4.1/SudokuMansion-CN-V1.7.4.1.zip)**
 
-[Release notes](https://github.com/litmusna/Sudoku-Mansion-Simplified-Chinese/releases/tag/V1.7.4) · [Game on Steam](https://store.steampowered.com/app/5005590/)
+[Release notes](https://github.com/litmusna/Sudoku-Mansion-Simplified-Chinese/releases/tag/V1.7.4.1) · [Game on Steam](https://store.steampowered.com/app/5005590/)
 
 This unofficial patch adds Simplified Chinese to *Sudoku Mansion*. It supports the full game on Steam for Windows, **version 1.7.4 (build 27838280)**. The ZIP file does not include the game. Install the game through Steam first.
 
@@ -15,7 +15,7 @@ If you find a translation error or believe the patch infringes your rights, emai
 ## Setup
 
 1. Close the game. Wait for Steam Cloud to finish the sync.
-2. Extract all the files from `SudokuMansion-CN-V1.7.4.zip`.
+2. Extract all the files from `SudokuMansion-CN-V1.7.4.1.zip`.
 3. Double-click `SudokuMansion-CN-Setup.exe`. Make sure the installer shows the correct game folder and version.
 4. Keep **将简体中文设为默认语言** (Set Simplified Chinese as the default language) selected. Click **安装汉化** (Install).
 5. After the installation, start the game from Steam or your usual shortcut.
@@ -61,17 +61,17 @@ After a game update, click **检查状态** (Check status) first. If the game ve
 
 ## Check the download
 
-The installer has no digital signature. Download `SudokuMansion-CN-V1.7.4.zip` from the release page.
+The installer has no digital signature. Download `SudokuMansion-CN-V1.7.4.1.zip` from the release page.
 
 Open PowerShell in the download folder. Run this command to calculate the SHA-256 hash of the ZIP file.
 
 ```powershell
-Get-FileHash .\SudokuMansion-CN-V1.7.4.zip -Algorithm SHA256
+Get-FileHash .\SudokuMansion-CN-V1.7.4.1.zip -Algorithm SHA256
 ```
 
 Compare the result with the value below. Ignore differences between uppercase and lowercase letters. If the values differ, do not run the installer.
 
 ```text
-59638df58c0a82893e2fac8f5c147cf74f5651daf2e1016ed00096295ee9fbf7
+bbf530b5d1d47ba2d181eb03267f516656fd68d483926a3c87e0188921077858
 ```
 
