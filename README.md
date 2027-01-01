@@ -2,11 +2,11 @@
 
 **简体中文** · [English](README.en.md)
 
-**[下载汉化包 v1.0.0（ZIP）](https://github.com/litmusna/Sudoku-Mansion-Simplified-Chinese/releases/download/v1.0.0/SudokuMansion-CN-v1.0.0.zip)**
+**[下载汉化包 V1.7.4（ZIP）](https://github.com/litmusna/Sudoku-Mansion-Simplified-Chinese/releases/download/V1.7.4/SudokuMansion-CN-V1.7.4.zip)**
 
-[发布说明](https://github.com/litmusna/Sudoku-Mansion-Simplified-Chinese/releases/tag/v1.0.0) · [Steam 游戏页面](https://store.steampowered.com/app/5005590/)
+[发布说明](https://github.com/litmusna/Sudoku-Mansion-Simplified-Chinese/releases/tag/V1.7.4) · [Steam 游戏页面](https://store.steampowered.com/app/5005590/)
 
-这是《Sudoku Mansion》的非官方简体中文补丁，适用于 **Windows 上的 Steam 正式版 1.7.3（Build 27782384）**。压缩包不含游戏本体，请先在 Steam 安装《Sudoku Mansion》。
+这是《Sudoku Mansion》的非官方简体中文补丁，适用于 **Windows 上的 Steam 正式版 1.7.4（Build 27838280）**。压缩包不含游戏本体，请先在 Steam 安装《Sudoku Mansion》。
 
 汉化范围包括主菜单、设置、教程、数独规则、解题提示和全部 57 个官方房间的文字，也包括庄园编辑器和游戏内的创意工坊界面。
 
@@ -15,7 +15,7 @@
 ## 配置
 
 1. 退出游戏，等 Steam 云同步完成。
-2. 完整解压 `SudokuMansion-CN-v1.0.0.zip`。
+2. 完整解压 `SudokuMansion-CN-V1.7.4.zip`。
 3. 双击 `SudokuMansion-CN-Setup.exe`，核对安装器自动找到的游戏目录和版本。
 4. 保持勾选 **将简体中文设为默认语言**，点击 **安装汉化**。
 5. 安装完成后，照常从 Steam 或原来的快捷方式启动游戏。
@@ -61,17 +61,17 @@ Steam 更新游戏后，请先点击 **检查状态**。如果提示版本不兼
 
 ## 核对下载文件
 
-安装器没有数字签名。请下载发布页里的 `SudokuMansion-CN-v1.0.0.zip`。
+安装器没有数字签名。请下载发布页里的 `SudokuMansion-CN-V1.7.4.zip`。
 
 在下载目录打开 PowerShell，运行以下命令计算 ZIP 文件的 SHA-256 校验值。
 
 ```powershell
-Get-FileHash .\SudokuMansion-CN-v1.0.0.zip -Algorithm SHA256
+Get-FileHash .\SudokuMansion-CN-V1.7.4.zip -Algorithm SHA256
 ```
 
 请将结果与下方的校验值比对。字母大小写不影响比对结果。如果两者不一致，请勿运行安装器。
 
 ```text
-a93279034fdd4d2c6d0eb4fb92df879c6821dff804b95a523050c996010fca8c
+59638df58c0a82893e2fac8f5c147cf74f5651daf2e1016ed00096295ee9fbf7
 ```
 
